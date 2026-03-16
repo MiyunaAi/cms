@@ -1,0 +1,7 @@
+{
+  "name": "School Club Management System (SCMS)",
+  "description": "A comprehensive system for school club enrollment, smart attendance tracking, and academic reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
